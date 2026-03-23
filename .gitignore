@@ -1,0 +1,17 @@
+# Data files (no subir datos reales)
+data/input/*.csv
+data/input/*.xlsx
+output/tables/*.csv
+
+# Plots generados
+output/plots/*.png
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# System files
+.DS_Store
+Thumbs.db
